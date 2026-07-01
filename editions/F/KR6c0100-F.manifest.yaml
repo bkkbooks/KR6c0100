@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6c0100/F/v1
+canonical_location: https://kanripo.org/bkk/KR6c0100/F/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛般若波羅蜜經（御注並序）
+  identifiers:
+    krp: KR6c0100
+    cbeta: F03n0100
+    cbeta_old_id: F03n0100
+    authorityid: CA0008069
+    json_key: F0100
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/F/F03/F03n0100.xml
+    old_id: F03n0100
+  edition:
+    short: F
+assets:
+  parts:
+  - {seq: 0, filename: KR6c0100_000-F.yaml, hash: 'sha256:63a5cfe5ccd1633dfba96ff0d4763e85137db6f8934da833f63e5a6aefb731e1'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6c0100_000-F.markers.yaml, hash: 'sha256:4d7a81bdd6f3f5d868b7ffe30a7c7fdce749b6d4fd802d595e28657a873fff99'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6c0100_F_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6c0100_F_000-mulu-2
+    span:
+    - front
+    - 306
+    - 306
+  label: 御注
+  type: mulu
+  level: 1
+hash: sha256:d60b4a7a05c589602ebd4a31264f30716f736e13497435e439f58fd557c9c950
